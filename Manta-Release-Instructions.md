@@ -1,5 +1,3 @@
-Manta Release Instructions
-===========================
 
 ## Version Semantics
 
@@ -19,6 +17,7 @@ git checkout manta
 git merge --no-ff manta-release-tom-cruise
 # add a tag for release
 git tag v3.0.0-alpha.4
-# push the commit together with release tag to manta, this should trigger a release build, and generate the release binary automatically 
+# push the commit together with release tag to manta, this should trigger 
+# a release build, and generate the release binary automatically 
 git push origin manta --tags
 ``` 
