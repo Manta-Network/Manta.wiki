@@ -53,8 +53,10 @@ https://github.com/Manta-Network/Manta/tree/manta-pc/docs
 --validator \
 --alice \
 --force-authoring \
+-lcumulus-collator=trace,cumulus-network=trace,cumulus-consensus=trace \ (can be omitted)
 -- \
 --discover-local \
+--no-beefy \
 --chain rococo.json
 ```
 
@@ -76,9 +78,11 @@ https://github.com/Manta-Network/Manta/tree/manta-pc/docs
 --validator \
 --alice \
 --force-authoring \
+-lcumulus-collator=trace,cumulus-network=trace,cumulus-consensus=trace \ (can be omitted)
 -- \
 --discover-local \
 --chain rococo.json
+--no-beefy \
 ```
 
 Follow this link to register both parachains:
