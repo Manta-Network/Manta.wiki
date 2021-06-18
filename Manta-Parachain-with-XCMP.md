@@ -53,7 +53,7 @@ https://github.com/Manta-Network/Manta/tree/manta-pc/docs
 --validator \
 --alice \
 --force-authoring \
--lcumulus-collator=trace,cumulus-network=trace,cumulus-consensus=trace \ (can be omitted)
+-lcumulus-collator=trace,cumulus-network=trace,cumulus-consensus=trace \
 -- \
 --discover-local \
 --no-beefy \
@@ -78,7 +78,7 @@ https://github.com/Manta-Network/Manta/tree/manta-pc/docs
 --validator \
 --alice \
 --force-authoring \
--lcumulus-collator=trace,cumulus-network=trace,cumulus-consensus=trace \ (can be omitted)
+-lcumulus-collator=trace,cumulus-network=trace,cumulus-consensus=trace \
 -- \
 --discover-local \
 --chain rococo.json
