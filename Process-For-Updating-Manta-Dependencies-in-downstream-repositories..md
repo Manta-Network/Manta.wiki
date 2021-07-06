@@ -20,9 +20,9 @@ As you can see you only run ``cargo update -p`` once in each repo. All indirect 
 2. Now you want to replicate this on CI. The check_integration_success script does that by cloning all downstream repositories on a branch of your choosing and building them.
 3. Let’s call that branch the “sync commit” branch. We can push our local changes to such branches and update all Cargo.toml files to use those branches instead of the default (manta and calamari)
 4. Once that is set up, you need to update the“check_integration_success`` script, by changing the $BRANCH_STRING variable with the name of your sync branches. Make sure they are all with the same name.
-6. Similar to the process when you have no breaking change you gotta move downstream repository by repository through your sync branches.
-   6.1 Revert the Cargo.toml file to its original state and run `cargo update -p`` for the upstream dependency. 
-   6.2 The check_integration_failure script will be failing, 
-   6.3 The check_integration_success should be passing, as long as you changed the $BRANCH_STRING variable to use your sync branches. 
-   6.5 Once you see green, you can merge and move to the next repo.
+5. Similar to the process when you have no breaking change you gotta move downstream repository by repository through your sync branches.
+   * Revert the Cargo.toml file to its original state and run `cargo update -p`` for the upstream dependency.
+   * The check_integration_failure script will be failing.
+   * The check_integration_success should be passing, as long as you changed the $BRANCH_STRING variable to use your sync branches. 
+   * Once you see green, you can merge and move to the next repo.
    
