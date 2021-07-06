@@ -1,6 +1,6 @@
 What is meant by downstream is all the repositories in which the working repository integrates. For example if we are working on ``manta-crypto`` , downstream would be ``manta-types``, ``manta-api``, ``pallet-manta-pay``, ``manta-runtime``.
 
-# When you don't have a breaking changes:
+# When you don't have a breaking change:
 
 Merge downstream repositories cascadingly. Update dependencies using ``cargo udapte -p <dep>``, then merge, then move to the next repo.
 
