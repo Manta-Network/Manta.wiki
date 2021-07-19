@@ -36,14 +36,14 @@ yarn start config.json
 ```
 ./target/release/manta-pc \
 try-runtime \
---chain manta-pc-local \
+--chain <chain-spec> \
 --url <ws/s port>
 --block-at <block-hash> \
 on-runtime-upgrade \
 live
 ```
 
-Take note that you must provide a ``--chain`` argument 
+Take note that you must provide a ``--chain`` argument.
 
 Furthermore you need to provide a ``url`` and a ``block`` hash from the test-net we launched in step 2. The defaults are the 9944 port and the latest finalized block respectively.
 
