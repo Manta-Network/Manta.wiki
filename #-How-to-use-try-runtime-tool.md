@@ -34,19 +34,18 @@ yarn start config.json
 
 3. Run the full command:
 ```
-/target/release/manta-pc \
---chain manta-pc-local \
---block-at <block-hash> \
+./target/release/manta-pc \
 try-runtime \
+--chain manta-pc-local \
+--url <ws/s port>
+--block-at <block-hash> \
 on-runtime-upgrade \
 live
 ```
 
 Take note that you must provide a ``--chain`` argument 
 
-Furthermore you need to provide a block hash from the test-net we launched in step 3. Unfortunately we can only scrape the node with default port 9944.
-
-Currently providing a custom port errors out, and needs to be investigatged.
+Furthermore you need to provide a ``url`` and a ``block`` hash from the test-net we launched in step 2. The defaults are the 9944 port and the latest finalized block respectively.
 
 ``on-runtime-upgrade`` will invoke all the hooks in our pallets and runtime.
 
