@@ -45,7 +45,7 @@ live
 
 Take note that you must provide a ``--chain`` argument.
 
-Furthermore you need to provide a ``url`` and a ``block`` hash from the test-net we launched in step 2. The defaults are the 9944 port and the latest finalized block respectively.
+Furthermore you need to provide a ``--url`` and a ``--block-at`` hash from the test-net we launched in step 2. The defaults are the 9944 port and the latest finalized block respectively.
 
 ``on-runtime-upgrade`` will invoke all the hooks in our pallets and runtime.
 
