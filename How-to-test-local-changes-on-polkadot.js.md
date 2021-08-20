@@ -45,6 +45,4 @@ yarn build
     
 5. Hopefully soon we will figure out how the Polkadot.JS team does this internally but until then you can iterate sort of fast with this method.
 
-    Here's is an ongoing issue and discussion with one of their developers about this ----> https://github.com/polkadot-js/common/issues/1064
-
 6. Happy coding!
