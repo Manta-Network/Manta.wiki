@@ -35,25 +35,21 @@ Now that we are familiar with the different periods let's go through the lifetim
 
 ### Launch Period
 
-We mentioned this is the period where a proposal gets turned into a referendum. First we need to establish there are 3 ways to generate proposals:
+We mentioned this is the period where a proposal gets turned into a referendum. First we need to establish there are 2 ways to generate proposals:
 
 1. **Public Token Holders** using the democracy pallet
-2. **Council** using a pallet_collective instance.
-3. **Technical Committee** using a secondary palllet_collective instance
+2. **Council** using a pallet_collective instance
 
-Let's walk through each of them separately:
+In both cases first a pre-image hash of the proposal is created. Once we have that let's walk through each of them separately:
 
-1. Any public token holder can create a proposal. This proposal can then be seconded (with more stake) by other users during the launch period. There can be multiple proposals but ultimately only one, with the most backing, will be pushed to referendum at the end of the period.
-2. Council can create their own proposals, and their mechanism is different than the public token holder proposals. They each have 1 vote and majority wins.
-
+1. Any public token holder can submit a pre-image hash as a proposal, which goes into the public proposal queue. This proposal can then be seconded (with more stake) by other users during the launch period. There can be multiple proposals but ultimately only one, with the most backing, will be pushed to referendum at the end of the period.
+2. Council can submit their own proposals using pre-image hashes, aka external proposals, aka council motions. Once the motion is put to vote each councilor has one vote and there's a threshold that needs to be reached. If the motion passes it will be moved to the external proposal queue and it will wait to be bumped to referendum.
 
 It's important to pause and mention that even though we have described two independent mechanisms to create proposals only 1 at a time will be pushed to be voted on as a referendum. The reason for having 1 referendum at a time is to avoid situations where we vote for 2 completely opposite actions and both passing. In order for things to be fair, the public token holders and council will rotate who gets to make the proposal each launch period. 
 
-3. A special case is the technical committee, which can create their own proposals with drastically reduced voting and enactment periods, in order to push stuff like bug fixes much quicker. A technical committee referendum is allowed to run alongside other referendums, which is an exception to the rule we established earlier. Even though these referendums are fast tracked, they still have to be voted on by the public.
+Both types of proposals can be cancelled during this period by the Technical Committee.
 
-It is possible to have instant or fast-tracked launch periods. In our runtime instant launch periods can happen when the technical committee unanimous. It can be fast-tracked with two-thirds of the technical committee agree.
-
-Similarly proposals can also be canceled before they become referendums.
+Furthermore It is possible to have instant or fast-tracked launch periods. In our runtime instant launch periods can happen when the technical committee unanimous. It can be fast-tracked with two-thirds of the technical committee agree.
 
 ### Voting Period
 
@@ -61,12 +57,14 @@ At this point things converge and the process is the same no matter how the refe
 The majority of the stake needs to make a decision. No matter what, if 51% of the total stake votes on something it will be passed.
 But in the case of low voting turnouts there's a mechanism called `Adaptive Quorum Biasing`, which will change the pass thresholds depending on vote participation. Most of the time with a bias towards not passing.
 
-Here's where technical committee and council have slightly more power. For example unanimous proposals will have lower thresholds to pass during the voting period.
+Adaptive Quorum Biasing is used only for referendums created from external proposals, meaning only proposals created by The Council. The type of AQB depends on the type of proposal that was initially submitted `external_proposal_default` or `external_proposal_majority`
 
-Moreover referendums can also be canceled, i.e. if a bug is found late in the process. However referendums can only be cancelled once, and then can then be resubmitted.
+This period can be fast-tracked similarly to how the Launch Period could be fast tracked. A unanimous Technical Committee can make it instant or if not unanimous but in agreement, they can drastically reduce it.
+
+Finally referendums can be canceled during the voting period by the Council submitting and passing a motion. However referendums can only be cancelled once, and then can then be resubmitted.
 
 ### Enactment Period
 
 At this point the system has autonomy and simply executes the passed referendum using `pallet_scheduler`. As we mentioned before the reason for the delay is for stake holders to either prepare for the change or leave the system if they are not ok with it.
 
-This period can be drastically reduced for referendums that are created by the Technical Committee.
+This period can be fast-tracked similarly to how the Launch Period and Voting Period could be fast tracked. A unanimous Technical Committee can make it instant or if not unanimous but in agreement, then can drastically reduce it.
