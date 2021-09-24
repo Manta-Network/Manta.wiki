@@ -4,8 +4,9 @@ I have drawn from the following resources:
 ### Video Resources
 1. [Governance on Polkadot by Bill Laboon](https://www.youtube.com/watch?v=9B10wX9Mphc)
 2. [Governance with FRAME](https://www.crowdcast.io/e/substrate-seminar/25) 
+3. [Polkadot Decoded 2020: The Power of Polkadot’s On-Chain Governance & Treasury](https://www.youtube.com/watch?v=kc3BIUBX8AA) 
+4. [Gavin Wood - A Walkthrough of Polkadot's Governance](https://www.youtube.com/watch?v=o8sAhDY6IyY) 
 
-First one is much more concise and better overview of the subject IMO.
 
 ### Blog Resources
 1. [Polkadot Governance](https://polkadot.network/polkadot-governance/)
