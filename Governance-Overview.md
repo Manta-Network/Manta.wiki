@@ -11,6 +11,7 @@ I have drawn from the following resources:
 ### Blog Resources
 1. [Polkadot Governance](https://polkadot.network/polkadot-governance/)
 2. [Kusama Governance](https://polkadot.network/kusama-rollout-and-governance/)
+3. [Kusama Treasury](https://polkadot.network/blog/kusama-treasury-funds-seven-teams-in-seven-weeks/)
 
 ### Wiki Resources
 1. [Learn Governance](https://wiki.polkadot.network/docs/learn-governance)
