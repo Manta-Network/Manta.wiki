@@ -48,6 +48,7 @@ In both cases first a pre-image hash of the proposal is created. Once we have th
    - `democracy.externalPropose()`
    - `democracy.externalProposeMajority()`
    - `democracy.externalProposeDefault()`
+
 Once such motions are put to internal vote each councilor has one vote and there's a threshold that needs to be reached. If the threshold is reached the proposal will be moved to the `external proposal queue` where it will wait to be bumped to a referendum.
 
 It's important to pause and mention that even though we have described two independent mechanisms to create proposals only 1 at a time will be pushed to be voted on as a referendum. The reason for having 1 referendum at a time is to avoid situations where we vote for 2 completely opposite actions and both passing. In order for things to be fair, the public token holders and council will rotate who gets to make the proposal each launch period. 
