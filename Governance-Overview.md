@@ -55,7 +55,7 @@ It's important to pause and mention that even though we have described two indep
 
 Both types of proposals can be cancelled during this period by the Technical Committee.
 
-Furthermore It is possible to have instant or fast-tracked launch periods. This will work only for external proposals created by `democracy.externalPropose()` or `democracy.externalProposeDefault()`. In the `Calamari` runtime configuration instant launch periods can happen when the technical committee is unanimous. It can be fast-tracked with two-thirds of the technical committee agree.
+Furthermore it is possible for the Technical Committee to fast track the launch period and table a referendum immediately. Works only for external proposals created by `democracy.externalPropose()` or `democracy.externalProposeDefault()`.
 
 ### Voting Period
 
